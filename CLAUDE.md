@@ -59,6 +59,14 @@ make documentation-dev       # local dev server
 make documentation-build     # production build
 ```
 
+## Backend implementation (this fork)
+
+A Conduit backend lives in `backend/` on branch `feat/conduit-backend`. See `backend/CLAUDE.md` for its commands and architecture. It targets this spec — run its tests with:
+
+```sh
+HOST=http://localhost:3000/api ./specs/api/run-api-tests-hurl.sh
+```
+
 ## Answering "how do I build an implementation?"
 
 Implementations live in their **own** repos, not here. Point users to:
